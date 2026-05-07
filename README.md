@@ -32,7 +32,7 @@ The package is distributed as a zip file via GitHub Pages:
 
 ## Usage
 
-This package is consumed by the deploy workflow in your GitHubClaw instance repo (e.g., `th_claw1`). The deploy workflow downloads the package, extracts the Terraform configs and Worker code, and applies them to your Cloudflare account.
+This package is consumed by the deploy workflow in your GitHubClaw instance repo (e.g., `th_claw_demo`). The deploy workflow downloads the package, extracts the Terraform configs and Worker code, and applies them to your Cloudflare account.
 
 ## License
 
